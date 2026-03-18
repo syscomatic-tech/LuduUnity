@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 125b9f6e6906d6e4897a443b3c12729c, type: 3}
+  m_Name: New Atlas1
+  m_EditorClassIdentifier: 
+  material: {fileID: 2100000, guid: f9ccd90b4856afa45af16cb79241ec99, type: 2}
+  mSprites:
+  - name: app-icon
+    x: 1253
+    y: 1485
+    width: 523
+    height: 563
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 70
+    paddingRight: 7
+    paddingTop: 6
+    paddingBottom: 31
+  - name: avatars 1
+    x: 0
+    y: 1111
+    width: 1210
+    height: 220
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: CrownBig
+    x: 1010
+    y: 550
+    width: 558
+    height: 380
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 12
+    paddingRight: 5
+    paddingTop: 10
+    paddingBottom: 10
+  - name: CrownBigShadow
+    x: 1211
+    y: 931
+    width: 575
+    height: 400
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: CrownIcon
+    x: 477
+    y: 707
+    width: 532
+    height: 403
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 29
+    paddingRight: 81
+    paddingTop: 35
+    paddingBottom: 62
+  - name: FlagShadow
+    x: 0
+    y: 386
+    width: 636
+    height: 247
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 54
+    paddingRight: 53
+    paddingTop: 4
+    paddingBottom: 16
+  - name: GameName
+    x: 1569
+    y: 655
+    width: 436
+    height: 275
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 3
+    paddingRight: 3
+    paddingTop: 0
+    paddingBottom: 0
+  - name: ludologo
+    x: 637
+    y: 358
+    width: 506
+    height: 191
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 44
+    paddingRight: 50
+    paddingTop: 22
+    paddingBottom: 43
+  - name: sdfsf
+    x: 0
+    y: 1332
+    width: 1252
+    height: 716
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 342
+    paddingRight: 326
+    paddingTop: 155
+    paddingBottom: 209
+  - name: Square
+    x: 0
+    y: 634
+    width: 476
+    height: 476
+    borderLeft: 130
+    borderRight: 130
+    borderTop: 130
+    borderBottom: 130
+    paddingLeft: 12
+    paddingRight: 12
+    paddingTop: 12
+    paddingBottom: 12
+  - name: StarShine
+    x: 1777
+    y: 1826
+    width: 200
+    height: 222
+    borderLeft: 0
+    borderRight: 0
+    borderTop: 0
+    borderBottom: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}

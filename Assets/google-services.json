@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "405662378455",
+    "project_id": "royalludo-9a6ab",
+    "storage_bucket": "royalludo-9a6ab.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405662378455:android:94bf3f2f1057c833788392",
+        "android_client_info": {
+          "package_name": "com.royalludo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "405662378455-93hjrbklk8q7s84334hcclso40ab76mf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-GOETrpaw9hamO-v70-Wk3N3iaaSxpIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "405662378455-93hjrbklk8q7s84334hcclso40ab76mf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

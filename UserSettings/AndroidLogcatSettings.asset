@@ -1,0 +1,235 @@
+{
+    "m_SelectedDeviceId": "192.168.1.5:5555",
+    "m_SelectedPackage": {
+        "deviceId": "",
+        "name": "",
+        "processId": 0,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownPackagesForSerialization": [
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "net.oneplus.launcher",
+            "processId": 20467,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 14057,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 14451,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 14961,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 15664,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 16435,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 19051,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 19332,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 19735,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 19935,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 20369,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 22006,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 28268,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 28843,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 29530,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 6560,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 7168,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 8356,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 8674,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 9041,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 25989,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.5:5555",
+            "name": "com.Ludowarrior",
+            "processId": 28686,
+            "exited": false
+        },
+        {
+            "deviceId": "192.168.1.3:5555",
+            "name": "com.Ludowarrior",
+            "processId": 26785,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.3:5555",
+            "name": "com.Ludowarrior",
+            "processId": 7422,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.3:5555",
+            "name": "com.Ludowarrior",
+            "processId": 12615,
+            "exited": true
+        },
+        {
+            "deviceId": "192.168.1.3:5555",
+            "name": "com.google.android.youtube",
+            "processId": 19903,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowHeight": 300.0,
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "Behavior": 0
+    },
+    "m_FilterOptions": {
+        "m_Filter": "logg",
+        "m_UseRegularExpressions": false,
+        "m_MatchCase": false
+    },
+    "m_SymbolPaths": [],
+    "m_CaptureVideoSettings": {
+        "TimeLimitEnabled": false,
+        "TimeLimit": 180,
+        "VideoSizeEnabled": false,
+        "VideoSizeX": 1280,
+        "VideoSizeY": 720,
+        "BitRateEnabled": false,
+        "BitRateK": 20000,
+        "DisplayIdEnabled": false,
+        "DisplayId": ""
+    }
+}
